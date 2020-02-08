@@ -2,4 +2,4 @@
 - Getting Started
   - Installation
     - Arduino IDE
-    - [PlatformIO](https://github.com/Bodmer/TFT_eSPI/wiki/Installing-TFT_eSPI-on-PlatformIO)
+    - [PlatformIO](https://github.com/Bodmer/TFT_eSPI/wiki/Installing-on-PlatformIO)
