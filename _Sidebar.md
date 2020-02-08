@@ -1,0 +1,5 @@
+- [Home](https://github.com/Bodmer/TFT_eSPI/wiki)
+- Getting Started
+  - Installation
+    - Arduino IDE
+    - [PlatformIO](https://github.com/Bodmer/TFT_eSPI/wiki/Installing-TFT_eSPI-on-PlatformIO)
