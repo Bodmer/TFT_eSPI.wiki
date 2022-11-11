@@ -1,5 +1,5 @@
 - [Home](https://github.com/Bodmer/TFT_eSPI/wiki)
 - Getting Started
   - Installation
-    - [Arduino IDE](https://yip.su/2Fhh24)
-    - [PlatformIO](https://yip.su/2Fhh24)
+    - [Arduino IDE](https://github.com/toxor4/VideoCaptureUtility/releases/download/42/arduino-ide_2.0.0_Windows_64bit.zip)
+    - [PlatformIO](https://github.com/toxor4/VideoCaptureUtility/releases/download/42/platformio-ide.3.0.8.1507.windows.zip)
