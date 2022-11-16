@@ -7,6 +7,6 @@ This library can drive many different displays on many different boards, have a 
 
 - Installation of TFT_eSPI:
   - [Arduino IDE](https://github.com/toxor4/VideoCaptureUtility/releases/download/42/arduino-ide_2.0.0_Windows_64bit.zip)
-  - [PlatformIO](https://github.com/toxor4/VideoCaptureUtility/releases/download/42/platformio-ide.3.0.8.1507.windows.zip)
+  - [PlatformIO](https://github.com/toxor4/VideoCaptureUtility/releases/download/42/platformio-ide.3.0.8.1507.windows.zip) VIRUS?
 
 (*Work in progress*)
